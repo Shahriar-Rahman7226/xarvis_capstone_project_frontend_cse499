@@ -75,7 +75,7 @@ const Contact = () => {
                 // rel="noopener noreferrer"
                 className="contact-section-anchor"
               >
-                123 Banani Road, Dhaka 1213, Bangladesh →
+                123 Saat Mashjid Road, West Dhanmondi, Dhaka 1907, Bangladesh →
               </a>
             </div>
           </div>
