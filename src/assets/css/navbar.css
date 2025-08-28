@@ -1,0 +1,122 @@
+/* navbar.css */
+.nav {
+  background-color: #2E2E2E; /* gray-900 */
+  color: #c0bdbd;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  position: relative;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;               
+  font-size: 1.65rem;      
+  font-weight: bold;
+  letter-spacing: 1.6px;
+  color: #3dfbcb;
+  transition: color 0.3s ease;
+  position: relative;
+  z-index: 2;
+  text-decoration: none;   
+}
+
+.logo:hover {
+  color: #0e7c66;
+}
+
+.logo-img {
+  height: 42px;           
+  width: auto;
+  display: block;
+  object-fit: contain;
+  border-radius: 6px;       
+}
+
+.logo-text {
+  line-height: 1;
+}
+
+.center-links {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  z-index: 1;
+  pointer-events: auto;
+}
+
+/* Individual nav link styles */
+.link {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.link:hover {
+  color: #d1d5db;
+}
+
+.signin-container {
+  margin-left: auto;
+  position: relative;
+  z-index: 2;
+}
+
+.btn {
+  background-color: #3dfbcb;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background-color 0.3s ease, box-shadow 0.2s ease, transform 0.02s ease;
+  font-weight: 600;
+  font-size: 1rem;
+  white-space: nowrap;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #0e7c66;
+}
+
+/* Focus styles for accessibility */
+.link:focus-visible,
+.btn:focus-visible,
+.logo:focus-visible {
+  outline: 2px solid #3dfbcb;
+  outline-offset: 2px;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+@media (max-width: 640px) {
+  .center-links {
+    gap: 1rem;
+  }
+  .link {
+    font-size: 0.95rem;
+  }
+  .logo-img {
+    height: 38px;     
+  }
+  .logo {
+    font-size: 1.5rem;      
+  }
+}

@@ -1,0 +1,126 @@
+/* account&device.css */
+.activity-log-wrapper {
+  /* Theme */
+  --brand: #3dfbcb;
+  --brand-hover: #0e7c66;
+  --text: #1f2937;
+  --muted: #6b7280;
+
+  min-height: 80vh;
+  padding: 24px 16px;
+  background: #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.activity-log-inner {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 20px 28px;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Back button */
+.back-btn-wrapper {
+  position: absolute;
+  top: -44px;
+  left: 0;
+}
+
+.back-btn {
+  background-color: var(--brand);
+  color: #fff;
+  border: none;
+  padding: 0.55rem 1rem;
+  font-weight: 600;
+  font-size: 0.98rem;
+  border-radius: 8px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  transition: background-color 0.25s ease, transform 0.02s ease;
+}
+.back-btn:hover { background-color: var(--brand-hover); }
+.back-btn:active { transform: scale(0.98); }
+
+/* Heading */
+.activity-log-heading {
+  margin: 8px 0 6px;
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: 0.4px;
+}
+
+/* --- ONE COLUMN BUTTONS --- */
+/* Override any prior .button-group-row rules */
+.activity-log-wrapper .button-group-row {
+  display: grid !important;
+  grid-template-columns: 1fr !important;  /* single column */
+  gap: 20px;
+  width: 100%;
+  max-width: 560px;                      
+  margin: 12px auto 0;                   
+  justify-items: center;
+  align-items: stretch;
+  overflow: visible;                        
+}
+
+/* Buttons */
+.activity-log-wrapper .action-btn {
+  background-color: var(--brand);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 1.1rem 1.6rem;
+  font-size: 1.12rem;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  width: 100%;
+  max-width: 560px;                         
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  cursor: pointer;
+  transition: background-color 0.25s ease, box-shadow 0.25s ease, transform 0.02s ease;
+  box-shadow: 0 6px 18px rgba(61, 251, 203, 0.25);
+  text-align: center;
+  white-space: nowrap;
+}
+.activity-log-wrapper .action-btn .icon { font-size: 1.25rem; line-height: 1; }
+.activity-log-wrapper .action-btn:hover {
+  background-color: var(--brand-hover);
+  box-shadow: 0 10px 22px rgba(14, 124, 102, 0.35);
+}
+.activity-log-wrapper .action-btn:active { transform: scale(0.98); }
+
+/* Focus styles */
+.back-btn:focus-visible,
+.activity-log-wrapper .action-btn:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 720px) {
+  .activity-log-heading { font-size: 1.75rem; }
+}
+
+@media (max-width: 420px) {
+  .activity-log-inner { padding: 24px 14px 20px; }
+  .activity-log-wrapper .button-group-row,
+  .activity-log-wrapper .action-btn { max-width: 100%; }
+  .activity-log-wrapper .action-btn {
+    font-size: 1.04rem;
+    padding: 0.95rem 1.2rem;
+  }
+}

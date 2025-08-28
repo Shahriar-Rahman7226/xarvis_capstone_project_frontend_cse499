@@ -1,0 +1,31 @@
+/* footer.css */
+.footer {
+  background-color: #1f2937; /* Tailwind's gray-900 */
+  color: #c0bdbd;           /* Tailwind's gray-50 */
+  padding: 1.5rem 1rem;
+  text-align: center;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: #f9fafb;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.footer-links a:hover {
+  color: #93c5fd; /* Tailwind's blue-300 */
+}
+
+.footer-copy {
+  font-size: 0.875rem;
+  opacity: 0.8;
+}

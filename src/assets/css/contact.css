@@ -1,0 +1,110 @@
+/* contact.css */
+.contact-wrapper {
+  padding: 20px;
+  min-height: 80vh;
+  background-color: #c0bdbd;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact-inner {
+  width: 100%;
+  max-width: 1000px;
+}
+
+.back-btn-wrapper {
+  position: fixed;
+  top: 120px;
+  left: 20px;
+  width: max-content;
+  height: max-content;
+  z-index: 1000;
+  overflow: visible;
+}
+
+.back-btn {
+  position: absolute;
+  top: 50px;
+  left: 0;
+  background-color: #3dfbcb;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  z-index: 1;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  transition: background-color 0.3s ease;
+}
+
+.back-btn:hover {
+  background-color: #0e7c66;
+}
+
+.contact-heading {
+  font-size: 32px;
+  color: #222;
+  margin-top: 80px;
+  margin-bottom: 20px;
+  text-align: center;
+  width: 100%;
+}
+
+.contact-intro {
+  max-width: 700px;
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 40px;
+  text-align: center;
+  line-height: 1.5;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contact-sections {
+  max-width: 700px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin: 0 auto;
+}
+
+.contact-section {
+  background: white;
+  padding: 20px 25px;
+  border-radius: 8px;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+}
+
+.contact-section-title {
+  font-size: 22px;
+  margin-bottom: 8px;
+  color: #3dfbcb;
+}
+
+.contact-section-description {
+  font-size: 16px;
+  color: #444;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.contact-section-anchor {
+  font-weight: 600;
+  color: #3dfbcb;
+  text-decoration: none;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.contact-section-anchor:hover {
+  color: #0e7c66;
+  text-decoration: underline;
+}

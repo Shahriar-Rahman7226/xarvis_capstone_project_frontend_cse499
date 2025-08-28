@@ -1,0 +1,91 @@
+/* about.css */
+.about-wrapper {
+  padding: 20px;
+  min-height: 80vh;
+  background-color: #c0bdbd;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Inner container for consistent layout */
+.about-inner {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.back-btn-wrapper {
+  position: fixed;
+  top: 120px;
+  left: 20px;
+  z-index: 1000;
+}
+
+.back-btn {
+  background-color: #3dfbcb;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  transition: background-color 0.3s ease;
+}
+
+.back-btn:hover {
+  background-color: #0e7c66;
+}
+
+.about-heading {
+  font-size: 32px;
+  color: #222;
+  margin-top: 80px;
+  margin-bottom: 20px;
+  text-align: center;
+  width: 100%;
+}
+
+.about-intro {
+  max-width: 700px;
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 40px;
+  text-align: center;
+  line-height: 1.5;
+}
+
+.about-sections {
+  max-width: 700px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.about-section {
+  background: white;
+  padding: 20px 25px;
+  border-radius: 8px;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+}
+
+.about-section-title {
+  font-size: 22px;
+  margin-bottom: 8px;
+  color: #3dfbcb; /* theme color */
+}
+
+.about-section-description {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.5;
+}

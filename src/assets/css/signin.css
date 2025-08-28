@@ -1,0 +1,71 @@
+/* signin.css */
+.signin-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+  background-color: #c0bdbd;
+  padding: 20px;
+}
+
+.signin-form {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.signin-form h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.signin-form input {
+  width: 90%;
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.signin-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #3dfbcb;     /* base */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.signin-btn:hover {
+  background-color: #25e0b6;     /* hover */
+}
+
+.form-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.footer-btn {
+  background: none;
+  border: none;
+  color: #3dfbcb;                /* base */
+  cursor: pointer;
+  font-size: 14px;
+  text-decoration: underline;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.footer-btn:hover {
+  color: #0e7c66;                /* hover */
+}
